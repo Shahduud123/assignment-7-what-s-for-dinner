@@ -1,0 +1,249 @@
+/* Global style  */
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #FEFBEA; 
+
+  margin: 0;
+}
+
+
+/* Header */
+.header .left-side .side1 {
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(to right, #ff5900, #fe4920);
+}
+.header .left-side svg {
+  width: 20px;
+}
+.header .left-side h1 {
+  font-size: 24px;
+}
+.header .right-side svg {
+  color: oklch(44.6% 0.03 256.802);
+  width: 20px;
+}
+button {
+  background-color: transparent;
+  font-size: 1.25rem;
+}
+.svg1 {
+  width: 15px !important;
+}
+.header .right-side .image {
+  width: 40px;
+  height: 40px;
+  border: solid #fe4920;
+}
+/* main */
+.main .left-side .div-top svg {
+  width: 20px;
+}
+.main .left-side .div-top {
+  top: 20px;
+  left: 20px;
+}
+.main .left-side .div-bottom {
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+   margin-left: 0;
+  margin-right: 0;
+}
+.main .left-side img {
+  height: 700px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.main .left-side .card1 svg {
+  width: 25px;
+  color: orange;
+}
+.main .left-side .card2 svg {
+  width: 25px;
+  color: rgb(255, 4, 0);
+}
+.main .left-side .card3 svg {
+  width: 25px;
+  color: rgb(0, 132, 255);
+}
+.main .left-side,
+.main .right-side{
+  height: 700px;
+}
+.main .right-side .sp1 {
+  background-color: #dbfce7;
+  color: #4d8236;
+  font-size: 0.8125rem;
+}
+.main .right-side .sp2 {
+  background-color: #dbeafe;
+  color: #3447e6;
+  font-size: 0.8125rem;
+}
+.main .right-side .header h3 {
+  font-size: 2.5rem;
+}
+.main .right-side .header p {
+  font-size: 1.2rem;
+}
+.main .buttons svg {
+  color: #ff5900;
+  fill: #ff5900;
+}
+.buttons button {
+  width: 40px;
+  height: 40px;
+  background-color: #f9d8b2;
+}
+.buttons button:hover {
+  background-color: #f8c790;
+  transition: all 0.5s;
+}
+.main .right-side .time-warning {
+  background-color: #fef2f2;
+  border-left: 4px solid #c5313a;
+}
+.main .right-side .time-warning svg {
+  width: 25px;
+}
+.main .right-side .time-warning .p1 {
+  color: #9f0712;
+}
+.main .content .nav-link {
+  color: gray;
+}
+.main .content .nav-link svg {
+  width: 19px;
+}
+.main .content .nav-link:focus {
+  color: #ff5900;
+}
+.main .content .sec-1 {
+  background-color: #fff9eb;
+}
+.main .content .order {
+  background-color: #ff6900;
+  padding: 4px 10px;
+  font-size: 0.8375rem;
+}
+.main .content .tab-pane {
+  height: 300px;
+  overflow-y: auto;
+  background-color: #fff9ed;
+  border-radius: 15px;
+  padding: 20px 25px;
+}
+.right-side::-webkit-scrollbar,
+.sec-1::-webkit-scrollbar,
+.sec-2::-webkit-scrollbar ,
+.sec-4::-webkit-scrollbar {
+  width: 6px;
+}
+.right-side::-webkit-scrollbar-track,
+.sec-1::-webkit-scrollbar-track,
+.sec-2::-webkit-scrollbar-track ,
+.sec-4::-webkit-scrollbar-track {
+  background-color: #fff9ed;
+  border-radius: 10px;
+}
+.right-side::-webkit-scrollbar-thumb,
+.sec-1::-webkit-scrollbar-thumb,
+.sec-2::-webkit-scrollbar-thumb,
+.sec-4::-webkit-scrollbar-thumb {
+  background-color: #ffd0c5;
+  border-radius: 10px;
+}
+.sec-1::-webkit-scrollbar-thumb:hover,
+.sec-2::-webkit-scrollbar-thumb:hover,
+.sec-4::-webkit-scrollbar-thumb:hover {
+  background-color: #b46653;
+}
+.right-side .sec-2 .order1 {
+  width: 30px;
+  padding: 15px 24px;
+  font-size: 0.9375rem;
+}
+
+.right-side .sec-3 .card-1 {
+  background-color: #ffedd4;
+  width: 40px;
+  height: 40px;
+}
+.right-side .sec-3 .card-1 svg {
+  width: 18px;
+  color: #f54900;
+  height: 18px;
+}
+.right-side .sec-3 .card-box p {
+  color: #364153;
+  font-size: 1rem;
+}
+.right-side .sec-3 .card-box p {
+  color: #364153;
+  font-size: 1rem;
+}
+.right-side .sec-3 .card2 {
+  background-color: #dbeafe;
+}
+.right-side .sec-3 .card2 svg {
+  color: #155dfc;
+}
+.right-side .sec-3 .card3 {
+  background-color: #fef9c2;
+}
+.right-side .sec-3 .card3 svg {
+  color: #d08700;
+}
+.right-side .sec-3 .card4 {
+  background-color: #ffe2e2;
+}
+.right-side .sec-3 .card4 svg {
+  color: #e7000b;
+}
+.right-side .sec-3 .card5 {
+  background-color: #dbfce7;
+}
+.right-side .sec-3 .card5 svg {
+  color: #00a63e;
+}
+.right-side .sec-3 .card6 {
+  background-color: #fce7f3;
+}
+.right-side .sec-3 .card6 svg {
+  color: #e60076;
+}
+.right-side .sec-4 .card {
+  background-color: #E17100;
+  width: 20px;
+  height: 20px;
+}
+.right-side .sec-4 .card svg {
+ color:#FFFBEB;
+ width: 15px;
+ height: 15px;
+}
+.right-side .sec-4 .card-box{
+ background-color: #FFFBEB; 
+ border-left: 6px solid #FFB900;
+}
+.line{
+  border-top: 1px solid #e5e7eb;
+
+  
+}
+.right-side .button svg{
+  width: 20px;
+  height: 20px;
+}
+.right-side .button button {
+  background: linear-gradient(to right, #F44600, #E90005);
+  transition: transform 0.25s ease;
+}
+
+.right-side .button button:hover {
+  transform: scale(1.1) translateY(3px);
+}
